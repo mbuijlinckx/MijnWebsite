@@ -1,0 +1,61 @@
+MB Consultancy website
+======================
+
+Preview
+Open index.html in the in-app Browser preview or your browser.
+This is a static website: no package installation, build or server is needed.
+
+Booking
+The "View availability & book" button in index.html opens the public
+Microsoft Bookings link supplied by you. Bookings handles real availability,
+visitor details and confirmation. This site does not invent time slots,
+access your Outlook account or store visitors' booking information.
+The calendar opens separately rather than embedding an unverified iframe.
+Manage the meeting duration, schedule and online meeting settings in Bookings.
+
+Payment after booking
+The appointment card has two steps: book through Microsoft Bookings, then
+return to this page to pay for an appointment with an agreed fee.
+The "Pay with Revolut" link opens your supplied public payment page:
+https://revolut.me/mbuijlinckx
+No price, currency or fee for the introduction call has been assumed.
+
+Bank transfer is also offered in the expandable payment instructions.
+No account holder or IBAN is published. Share bank details privately after
+booking, during the appointment or through existing correspondence.
+Agree the recipient, amount, currency and payment reference with the client.
+The website does not send bank details automatically or verify transfers;
+you must share the instructions and reconcile payments yourself.
+
+Before accepting payments:
+- Verify the Revolut link resolves to your intended recipient and that your
+  account supports receiving payments for your consulting business.
+- Agree the service, amount and currency with the client before payment.
+- Arrange an appointment reference with the client for manual reconciliation.
+  Do not put client details in the public link.
+- Review fees, taxes, cancellation/refund terms and business disclosures.
+- Check the payment flow without sending money unless you intend a transaction.
+
+Bookings and Revolut are separate. This static site cannot detect a completed
+booking, enforce payment, reconcile appointments or verify payment success.
+Clients return here manually; no automatic redirect from Bookings is configured.
+Never place payment credentials or card collection forms in this static site.
+
+Before publishing
+- Review the proposed service descriptions and first-person About copy to
+  ensure they accurately represent your services.
+- The About section lists your supplied SC-900, SC-300, DP-900, AZ-900 and
+  MS-900 certifications. No credential verification links or official badge
+  images have been supplied. Review certification status before publishing.
+- Test the Bookings link signed out and confirm the meeting type is public.
+- Confirm your Bookings settings send the expected confirmation and meeting link.
+- Add any business contact and legal disclosures required for your business.
+- Upload index.html and styles.css together to an HTTPS static web host.
+- No fabricated credentials, client testimonials or experience claims are included.
+
+Editing
+Update text and the booking destination in index.html.
+Update colours, spacing and responsive layout in styles.css.
+The design uses dark navy surfaces with cyan and violet accents.
+Layouts use Flexbox, with wrapping and stacked sections for phones and tablets.
+There is no JavaScript, tracking, external font or cookie storage on this site.
